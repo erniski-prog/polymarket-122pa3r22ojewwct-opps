@@ -1,0 +1,4 @@
+# Dependencies for 928818.py (Polymarket test bot).
+# Both are optional — the script runs in an offline scaffold mode without them.
+py-clob-client>=0.17
+python-dotenv>=1.0
